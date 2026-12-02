@@ -1,0 +1,1 @@
+build\simstrat.exe config_files\simstrat_config_COMB_scenario.par
