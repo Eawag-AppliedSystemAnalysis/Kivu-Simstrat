@@ -1,0 +1,1 @@
+build\simstrat.exe config_files\simstrat_config_CI_scenario.par

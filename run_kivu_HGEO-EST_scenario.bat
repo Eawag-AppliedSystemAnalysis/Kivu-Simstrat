@@ -1,0 +1,1 @@
+build\simstrat.exe config_files\simstrat_config_HGEO-EST_scenario.par
